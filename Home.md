@@ -9,6 +9,7 @@ Welcome to the example-vanilla-extract wiki!
 - [vanilla-extract](https://vanilla-extract.style/)
 - [vanilla-extract - documentation](https://vanilla-extract.style/documentation/getting-started)
 - [vanilla-extract - site](https://github.com/seek-oss/vanilla-extract/tree/master/site)
+- [media queries in themes](https://github.com/seek-oss/vanilla-extract/discussions/598)
 
 ### Entry
 
