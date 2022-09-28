@@ -18,4 +18,4 @@ Welcome to the example-vanilla-extract wiki!
 
 ### UI Design
 
-- TBD
+- [The Github Blog](https://github.blog/)
